@@ -70,7 +70,7 @@ npm run serve
 **Transitioning `visibility` can break the keyboard.** `visibility: hidden` keeps the closed links out of the tab order. With `visibility` in the opening transition too, the links were still hidden on the first frame, and a fast Tab skipped them. Now it only transitions on close:
 
 ```scss
-.is-open & {
+.share__button[aria-expanded="true"] + & {
   visibility: visible;
   opacity: 1;
   transform: none;
@@ -80,7 +80,7 @@ npm run serve
 }
 ```
 
-**Closing is more than a second click.** The options also close with Escape (focus returns to the button), on an outside click, and when Tab leaves them. The button reports its state with `aria-expanded`.
+**Closing is more than a second click.** The options also close with Escape (focus returns to the button), on an outside click, and when Tab leaves them. The open state lives only in the button's `aria-expanded`, and the styles read it from there, so what people see and what screen readers announce can't drift apart.
 
 ### Known trade-offs
 

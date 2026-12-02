@@ -47,13 +47,13 @@
     outline-offset: 3px;
   }
 
-  .is-open & {
+  &[aria-expanded="true"] {
     @include active;
-  }
 
-  .is-open &:focus-visible {
-    @media (width < $bp-tablet) {
-      outline-color: $white;
+    &:focus-visible {
+      @media (width < $bp-tablet) {
+        outline-color: $white;
+      }
     }
   }
 }
@@ -78,7 +78,7 @@
     transform 0.2s,
     visibility 0.2s;
 
-  .is-open & {
+  .share__button[aria-expanded="true"] + & {
     visibility: visible;
     opacity: 1;
     transform: none;
@@ -157,7 +157,7 @@
 @media (prefers-reduced-motion: reduce) {
   .share__button,
   .share__options,
-  .is-open .share__options,
+  .share__button[aria-expanded="true"] + .share__options,
   .share__link {
     transition: none;
   }

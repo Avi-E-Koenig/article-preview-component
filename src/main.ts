@@ -2,10 +2,10 @@ const share = document.querySelector<HTMLElement>(".share");
 const shareButton = share?.querySelector<HTMLButtonElement>(".share__button");
 
 if (share && shareButton) {
-  const isOpen = () => share.classList.contains("is-open");
+  // aria-expanded is the only open state: the styles read it too
+  const isOpen = () => shareButton.getAttribute("aria-expanded") === "true";
 
   const setOpen = (open: boolean) => {
-    share.classList.toggle("is-open", open);
     shareButton.setAttribute("aria-expanded", String(open));
   };
 
