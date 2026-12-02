@@ -101,7 +101,9 @@
     &::after {
       content: "";
       position: absolute;
-      top: calc(100% - 1px); // overlap, or a hairline shows between box and arrow
+      top: calc(
+        100% - 1px
+      ); // overlap, or a hairline shows between box and arrow
       left: calc(50% - 0.75rem);
       width: 1.5rem; // 24px
       height: calc(0.75rem + 1px); // 12px
