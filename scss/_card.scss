@@ -1,0 +1,94 @@
+@use "tokens" as *;
+
+.card {
+  position: relative; // anchors the mobile share bar
+  width: 100%;
+  max-width: 28rem;
+  border-radius: $radius;
+  background-color: $white;
+  box-shadow: 0 2.5rem 2.5rem -0.625rem $shadow;
+
+  @media (min-width: $bp-tablet) {
+    display: grid;
+    grid-template-columns: 14.3125rem 1fr; // 229px
+    max-width: 38rem; // 608px
+  }
+
+  @media (min-width: $bp-desktop) {
+    grid-template-columns: 17.8125rem 1fr; // 285px
+    max-width: 45.625rem; // 730px
+  }
+}
+
+.card__image {
+  width: 100%;
+  height: 12.5rem; // 200px
+  object-fit: cover;
+  object-position: 0 0;
+  border-radius: $radius $radius 0 0;
+
+  // Zero basis: the text sets the row height and the photo fills it
+  @media (min-width: $bp-tablet) {
+    height: 0;
+    min-height: 100%;
+    object-position: 37% 0;
+    border-radius: $radius 0 0 $radius;
+  }
+
+  @media (min-width: $bp-desktop) {
+    object-position: 0 0;
+  }
+}
+
+.card__content {
+  padding: $space-400 1.875rem 1.125rem; // 32px 30px 18px
+
+  @media (min-width: $bp-tablet) {
+    padding: 2.5625rem 2.25rem 2.5625rem $space-400; // 41px 36px 41px 32px
+  }
+
+  @media (min-width: $bp-desktop) {
+    padding: 1.875rem $space-500; // 30px 40px
+  }
+}
+
+.card__title {
+  margin-bottom: $space-300;
+  font-size: $fs-title;
+  font-weight: $bold;
+  line-height: 1.3;
+  letter-spacing: 0.25px;
+  color: $grey-900;
+}
+
+.card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: $space-600;
+
+  @media (min-width: $bp-tablet) {
+    margin-top: $space-300;
+  }
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: $space-200;
+}
+
+.author__avatar {
+  width: 2.5rem; // 40px
+  height: 2.5rem;
+  border-radius: 50%;
+}
+
+.author__name {
+  font-weight: $bold;
+  color: $grey-900;
+}
+
+.author__date {
+  color: $grey-400;
+}

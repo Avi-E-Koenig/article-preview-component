@@ -1,0 +1,44 @@
+@use "tokens" as *;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  font-family: $font;
+  font-size: $fs-body;
+  font-weight: $medium;
+  line-height: 1.4;
+  color: $grey-500;
+  background-color: $grey-200;
+}
+
+// main and the footer share one cell, so the footer does not push the card up.
+// The bottom padding of main keeps the footer clear of the card.
+main,
+.attribution {
+  grid-area: 1 / 1;
+}
+
+main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  place-items: center;
+  align-content: center;
+  padding: 4rem $space-300;
+}

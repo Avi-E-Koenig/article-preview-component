@@ -1,0 +1,26 @@
+// Values from the Figma design system. Compile-time only.
+$white: #fff;
+$grey-200: #ecf2f8;
+$grey-400: #9daec2;
+$grey-500: #6e8098;
+$grey-900: #48556a;
+$shadow: rgb(201 213 225 / 50%);
+
+$font: "Manrope", sans-serif;
+$medium: 500;
+$bold: 700;
+
+$fs-title: 1.25rem; // 20px
+$fs-body: 0.8125rem; // 13px
+
+$space-200: 1rem;
+$space-300: 1.5rem;
+$space-400: 2rem;
+$space-500: 2.5rem;
+$space-600: 3rem;
+
+$radius: 0.625rem; // 10px
+
+// em, so the layout also responds to the user's default font size
+$bp-tablet: 48em; // 768px
+$bp-desktop: 64em; // 1024px
