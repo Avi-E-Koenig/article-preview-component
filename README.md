@@ -84,6 +84,8 @@ npm run serve
 
 **rem spacing can work against large text.** With a 32px browser default font (200% text), the paddings, gaps and controls doubled too, and a 375px screen scrolled sideways by 96px. Mobile insets, the avatar and the buttons are now in px, so only the text grows. The share bar is anchored to the author row, so it covers the row at any height.
 
+**Hover and focus states.** The share button uses its active colors on hover as well as when open, and the share icons fade to 70% opacity. Both rules sit inside `@media (hover: hover)`, so they don't stick after a tap on touch screens. Every link and button also has a visible `:focus-visible` outline for keyboard users.
+
 ### Known trade-offs
 
 I kept the design's colors, and some text is below the 4.5:1 that WCAG AA asks for: the body text (4.04:1), the date (2.27:1) and the "Share" label on the dark background (3.33:1).
