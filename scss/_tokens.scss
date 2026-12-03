@@ -19,6 +19,12 @@ $space-400: 2rem;
 $space-500: 2.5rem;
 $space-600: 3rem;
 
+// px on purpose: mobile insets and controls must not grow with the text,
+// or 200% text has no room left on a phone
+$page-inset: 24px;
+$card-inset: 30px;
+$card-inset-bottom: 18px;
+
 $radius: 0.625rem; // 10px
 
 // em, so the layout also responds to the user's default font size
