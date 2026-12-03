@@ -34,7 +34,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: added after submission
+- Solution URL: [Article preview component on Frontend Mentor](https://www.frontendmentor.io/solutions/article-preview-card-with-sass-typescript-and-accessible-share-menu-nj5fTOx_2e)
 - Repository URL: [github.com/Avi-E-Koenig/article-preview-component](https://github.com/Avi-E-Koenig/article-preview-component)
 - Live Site URL: [avi-e-koenig.github.io/article-preview-component](https://avi-e-koenig.github.io/article-preview-component/)
 
