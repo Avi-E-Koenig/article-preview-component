@@ -82,6 +82,8 @@ npm run serve
 
 **Closing is more than a second click.** The options also close with Escape (focus returns to the button), on an outside click, and when Tab leaves them. The open state lives only in the button's `aria-expanded`, and the styles read it from there, so what people see and what screen readers announce can't drift apart.
 
+**rem spacing can work against large text.** With a 32px browser default font (200% text), the paddings, gaps and controls doubled too, and a 375px screen scrolled sideways by 96px. Mobile insets, the avatar and the buttons are now in px, so only the text grows. The share bar is anchored to the author row, so it covers the row at any height.
+
 ### Known trade-offs
 
 I kept the design's colors, and some text is below the 4.5:1 that WCAG AA asks for: the body text (4.04:1), the date (2.27:1) and the "Share" label on the dark background (3.33:1).
@@ -96,7 +98,7 @@ I kept the design's colors, and some text is below the 4.5:1 that WCAG AA asks f
 I used [Claude Code](https://claude.com/claude-code) as a pair programmer:
 
 - I directed the work, chose Sass and TypeScript, and decided to follow the Figma file and its colors. Claude drafted the markup, Sass, TypeScript, workflow and this README, and read the exact values from the Figma file.
-- Scripted checks covered mouse, Enter, Space, Escape, Tab and outside clicks in Chromium, WebKit and Firefox at three widths, plus a width sweep from 320px to 1440px. They caught the skipped links.
+- Scripted checks covered mouse, Enter, Space, Escape, Tab and outside clicks in Chromium, WebKit and Firefox at three widths, plus a sweep from 320px to 1920px with 200% and 400% page zoom, landscape phones and 200% text. They caught the skipped links and the large-text overflow.
 
 ## Author
 
